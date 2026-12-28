@@ -75,9 +75,10 @@ const onSend=()=>{
                     <HeroVideoDialog
                         className="block dark:hidden"
                         animationStyle="from-center"
-                        videoSrc="https://www.example.com/dummy-video"
+                        videoSrc="https://www.youtube.com/embed/BAW3retoM5g"
                         thumbnailSrc="https://mma.prnewswire.com/media/2401528/1_MindtripProduct.jpg?p=facebook"
                         thumbnailAlt="Video Thumbnail"
+                        
                     />
                 </div>
 
