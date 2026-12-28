@@ -38,25 +38,25 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 
 
-To run this application, please install these packages:
-npx create-next-app@latest
-npm run dev
-npx shadcn@latest init
+To run this application, please install these packages: 
+npx create-next-app@latest 
+npm run dev 
+npx shadcn@latest init 
 
-npx shadcn@latest add textarea
-npx shadcn@latest add "https://magicui.design/r/hero-video-dialog"
-npx shadcn@latest add "https://ui.aceternity.com/registry/apple-cards-carousel.json"
-npx shadcn@latest add @reactframe/number-input
+npx shadcn@latest add textarea 
+npx shadcn@latest add "https://magicui.design/r/hero-video-dialog" 
+npx shadcn@latest add "https://ui.aceternity.com/registry/apple-cards-carousel.json" 
+npx shadcn@latest add @reactframe/number-input 
 
-npm install @clerk/nextjs
-npm install convex
-npx convex dev -> select project
+npm install @clerk/nextjs 
+npm install convex 
+npx convex dev -> select project 
 
-npm i @arcjet/next @arcjet/inspect
+npm i @arcjet/next @arcjet/inspect 
 
-npm i openai
-npm i axios
-npm i uuid
-npx shadcn@latest add @aceternity/timeline
-npm install --save mapbox-gl
-npx shadcn@latest add tooltip
+npm i openai 
+npm i axios 
+npm i uuid 
+npx shadcn@latest add @aceternity/timeline 
+npm install --save mapbox-gl 
+npx shadcn@latest add tooltip 
